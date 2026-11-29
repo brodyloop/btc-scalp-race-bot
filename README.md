@@ -1,6 +1,8 @@
 # BTC Scalp Race Bot
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-btc--race--4h--20261129--1500-blue)](https://make.fun/competitions/btc-race-4h-20261129-1500)
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/brodyloop/btc-scalp-race-bot/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/brodyloop/btc-scalp-race-bot/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
 
 A trading bot for the [BTC scalp race on 1-minute bars](https://make.fun/competitions/btc-race-4h-20261129-1500) bounty on make.fun: it trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute on-chain bars, starting with $1,000 of paper money.
 
